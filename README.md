@@ -1,0 +1,2 @@
+# PlayWrightAutomation
+PlayWright Web Automation
